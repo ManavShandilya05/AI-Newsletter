@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  ai-newsletter-agent:
+    build: .
+    container_name: ai_newsletter_agent
+    env_file:
+      - .env
+    restart: always
